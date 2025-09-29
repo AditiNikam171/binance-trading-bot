@@ -1,0 +1,426 @@
+2025-09-29 12:43:49,520 ERROR: API key and secret are required. Provide via --api-key/--api-secret or env vars.
+2025-09-29 12:49:02,521 ERROR: API key and secret are required. Provide via --api-key/--api-secret or env vars.
+2025-09-29 12:49:36,769 ERROR: API key and secret are required. Provide via --api-key/--api-secret or env vars.
+2025-09-29 12:49:39,665 ERROR: API key and secret are required. Provide via --api-key/--api-secret or env vars.
+2025-09-29 12:52:35,746 ERROR: API key and secret are required. Provide via --api-key/--api-secret or env vars.
+2025-09-29 12:55:42,917 DEBUG: python-binance Client is available and will be used if possible.
+2025-09-29 12:55:42,917 DEBUG: Pinging https://testnet.binancefuture.com/fapi/v1/ping
+2025-09-29 12:55:45,985 INFO: Connected to Binance Futures Testnet
+2025-09-29 12:55:45,985 DEBUG: Attempting to place order via python-binance client.futures_create_order
+2025-09-29 12:55:47,179 DEBUG: python-binance client failed: APIError(code=-2014): API-key format invalid.; falling back to REST
+2025-09-29 12:55:47,179 DEBUG: REQUEST -> POST https://testnet.binancefuture.com/fapi/v1/order symbol=BTCUSDT&side=BUY&type=MARKET&quantity=0.001&timestamp=1759130747179&signature=d685567289b45576c50944c0c716c4e8cd57b8ec622549e6552108fd654513cf
+2025-09-29 12:55:48,031 DEBUG: RESPONSE 401: {"code":-2014,"msg":"API-key format invalid."}
+2025-09-29 12:55:48,031 ERROR: Failed to place order: API error: {'code': -2014, 'msg': 'API-key format invalid.'}
+Traceback (most recent call last):
+  File "C:\Users\Admin\OneDrive\Desktop\Aditi\Projects\binance trading bot\main.py", line 255, in main
+    resp = bot.place_order(
+        symbol=args.symbol,
+    ...<7 lines>...
+        reduce_only=args.reduce_only,
+    )
+  File "C:\Users\Admin\OneDrive\Desktop\Aditi\Projects\binance trading bot\main.py", line 212, in place_order
+    return self._send_signed_request("POST", ORDER_ENDPOINT, rest_payload)
+           ~~~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\Admin\OneDrive\Desktop\Aditi\Projects\binance trading bot\main.py", line 132, in _send_signed_request
+    raise Exception(f"API error: {err}")
+Exception: API error: {'code': -2014, 'msg': 'API-key format invalid.'}
+2025-09-29 12:59:58,214 DEBUG: python-binance Client is available and will be used if possible.
+2025-09-29 12:59:58,215 DEBUG: Pinging https://testnet.binancefuture.com/fapi/v1/ping
+2025-09-29 12:59:59,374 INFO: Connected to Binance Futures Testnet
+2025-09-29 12:59:59,374 DEBUG: Attempting to place order via python-binance client.futures_create_order
+2025-09-29 13:00:00,487 DEBUG: python-binance client failed: APIError(code=-2014): API-key format invalid.; falling back to REST
+2025-09-29 13:00:00,487 DEBUG: REQUEST -> POST https://testnet.binancefuture.com/fapi/v1/order symbol=BTCUSDT&side=BUY&type=MARKET&quantity=0.001&timestamp=1759131000487&signature=bd14b73da000e2336e2b32081c802eec6014f6404a03c99b1ee1c7d109f872df
+2025-09-29 13:00:01,728 DEBUG: RESPONSE 401: {"code":-2014,"msg":"API-key format invalid."}
+2025-09-29 13:00:01,728 ERROR: Failed to place order: API error: {'code': -2014, 'msg': 'API-key format invalid.'}
+Traceback (most recent call last):
+  File "C:\Users\Admin\OneDrive\Desktop\Aditi\Projects\binance trading bot\main.py", line 255, in main
+    resp = bot.place_order(
+        symbol=args.symbol,
+    ...<7 lines>...
+        reduce_only=args.reduce_only,
+    )
+  File "C:\Users\Admin\OneDrive\Desktop\Aditi\Projects\binance trading bot\main.py", line 212, in place_order
+    return self._send_signed_request("POST", ORDER_ENDPOINT, rest_payload)
+           ~~~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\Admin\OneDrive\Desktop\Aditi\Projects\binance trading bot\main.py", line 132, in _send_signed_request
+    raise Exception(f"API error: {err}")
+Exception: API error: {'code': -2014, 'msg': 'API-key format invalid.'}
+2025-09-29 13:06:28,825 DEBUG: python-binance Client is available and will be used if possible.
+2025-09-29 13:06:28,826 DEBUG: Pinging https://testnet.binancefuture.com/fapi/v1/ping
+2025-09-29 13:06:30,043 INFO: Connected to Binance Futures Testnet
+2025-09-29 13:06:30,044 DEBUG: Attempting to place order via python-binance client.futures_create_order
+2025-09-29 13:06:31,233 DEBUG: python-binance client failed: APIError(code=-2015): Invalid API-key, IP, or permissions for action; falling back to REST
+2025-09-29 13:06:31,233 DEBUG: REQUEST -> POST https://testnet.binancefuture.com/fapi/v1/order symbol=BTCUSDT&side=BUY&type=MARKET&quantity=0.001&timestamp=1759131391233&signature=3ee2ec24a123a991a3ef10ff1edeb6aeb0062bfb40be9b7ac0050989402b7fc7
+2025-09-29 13:06:32,490 DEBUG: RESPONSE 401: {"code":-2015,"msg":"Invalid API-key, IP, or permissions for action"}
+2025-09-29 13:06:32,490 ERROR: Failed to place order: API error: {'code': -2015, 'msg': 'Invalid API-key, IP, or permissions for action'}
+Traceback (most recent call last):
+  File "C:\Users\Admin\OneDrive\Desktop\Aditi\Projects\binance trading bot\main.py", line 255, in main
+    resp = bot.place_order(
+        symbol=args.symbol,
+    ...<7 lines>...
+        reduce_only=args.reduce_only,
+    )
+  File "C:\Users\Admin\OneDrive\Desktop\Aditi\Projects\binance trading bot\main.py", line 212, in place_order
+    return self._send_signed_request("POST", ORDER_ENDPOINT, rest_payload)
+           ~~~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\Admin\OneDrive\Desktop\Aditi\Projects\binance trading bot\main.py", line 132, in _send_signed_request
+    raise Exception(f"API error: {err}")
+Exception: API error: {'code': -2015, 'msg': 'Invalid API-key, IP, or permissions for action'}
+2025-09-29 13:52:08,024 DEBUG: python-binance Client is available and will be used if possible.
+2025-09-29 13:52:08,025 DEBUG: Pinging https://testnet.binancefuture.com/fapi/v1/ping
+2025-09-29 13:52:09,231 INFO: Connected to Binance Futures Testnet
+2025-09-29 13:52:09,232 DEBUG: Attempting to place order via python-binance client.futures_create_order
+2025-09-29 13:52:10,379 DEBUG: python-binance client failed: APIError(code=-2015): Invalid API-key, IP, or permissions for action; falling back to REST
+2025-09-29 13:52:10,380 DEBUG: REQUEST -> POST https://testnet.binancefuture.com/fapi/v1/order symbol=BTCUSDT&side=BUY&type=MARKET&quantity=0.001&timestamp=1759134130380&signature=dff719611fd59a8a0f4dfe4007d69c21543d9cd106a9dcd30a7da55fa45ad1a2
+2025-09-29 13:52:11,535 DEBUG: RESPONSE 401: {"code":-2015,"msg":"Invalid API-key, IP, or permissions for action"}
+2025-09-29 13:52:11,536 ERROR: Failed to place order: API error: {'code': -2015, 'msg': 'Invalid API-key, IP, or permissions for action'}
+Traceback (most recent call last):
+  File "C:\Users\Admin\OneDrive\Desktop\Aditi\Projects\binance trading bot\main.py", line 255, in main
+    resp = bot.place_order(
+        symbol=args.symbol,
+    ...<7 lines>...
+        reduce_only=args.reduce_only,
+    )
+  File "C:\Users\Admin\OneDrive\Desktop\Aditi\Projects\binance trading bot\main.py", line 212, in place_order
+    return self._send_signed_request("POST", ORDER_ENDPOINT, rest_payload)
+           ~~~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\Admin\OneDrive\Desktop\Aditi\Projects\binance trading bot\main.py", line 132, in _send_signed_request
+    raise Exception(f"API error: {err}")
+Exception: API error: {'code': -2015, 'msg': 'Invalid API-key, IP, or permissions for action'}
+2025-09-29 13:56:07,555 DEBUG: python-binance Client is available and will be used if possible.
+2025-09-29 13:56:07,556 DEBUG: Pinging https://testnet.binancefuture.com/fapi/v1/ping
+2025-09-29 13:56:08,702 INFO: Connected to Binance Futures Testnet
+2025-09-29 13:56:08,703 DEBUG: Attempting to place order via python-binance client.futures_create_order
+2025-09-29 13:56:09,809 DEBUG: python-binance client failed: APIError(code=-2015): Invalid API-key, IP, or permissions for action; falling back to REST
+2025-09-29 13:56:09,809 DEBUG: REQUEST -> POST https://testnet.binancefuture.com/fapi/v1/order symbol=BTCUSDT&side=BUY&type=MARKET&quantity=0.001&timestamp=1759134369809&signature=c5b04ccbbc0c2c8f529ec9fd946dc19b6f8eb5a1e30b72d30663d936e892307b
+2025-09-29 13:56:10,948 DEBUG: RESPONSE 401: {"code":-2015,"msg":"Invalid API-key, IP, or permissions for action"}
+2025-09-29 13:56:10,948 ERROR: Failed to place order: API error: {'code': -2015, 'msg': 'Invalid API-key, IP, or permissions for action'}
+Traceback (most recent call last):
+  File "C:\Users\Admin\OneDrive\Desktop\Aditi\Projects\binance trading bot\main.py", line 255, in main
+    resp = bot.place_order(
+        symbol=args.symbol,
+    ...<7 lines>...
+        reduce_only=args.reduce_only,
+    )
+  File "C:\Users\Admin\OneDrive\Desktop\Aditi\Projects\binance trading bot\main.py", line 212, in place_order
+    return self._send_signed_request("POST", ORDER_ENDPOINT, rest_payload)
+           ~~~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\Admin\OneDrive\Desktop\Aditi\Projects\binance trading bot\main.py", line 132, in _send_signed_request
+    raise Exception(f"API error: {err}")
+Exception: API error: {'code': -2015, 'msg': 'Invalid API-key, IP, or permissions for action'}
+2025-09-29 14:01:27,885 ERROR: API key and secret are required. Provide via CLI or env vars.
+2025-09-29 14:02:13,596 DEBUG: python-binance Client available
+2025-09-29 14:02:13,597 DEBUG: Pinging https://testnet.binancefuture.com/fapi/v1/ping
+2025-09-29 14:02:14,815 INFO: Connected to Binance Futures Testnet
+2025-09-29 14:02:14,815 DEBUG: Placing order via python-binance client.futures_create_order
+2025-09-29 14:02:16,147 DEBUG: python-binance client failed: APIError(code=-2015): Invalid API-key, IP, or permissions for action; falling back to REST
+2025-09-29 14:02:16,148 DEBUG: REQUEST -> POST https://testnet.binancefuture.com/fapi/v1/order symbol=BTCUSDT&side=BUY&type=MARKET&quantity=0.001&timestamp=1759134736148&signature=ecd6a8e16dce75fbf4b531e778a095606fd1b35ba81bf7e770f9e91936e80b75
+2025-09-29 14:02:17,075 DEBUG: RESPONSE 401: {"code":-2015,"msg":"Invalid API-key, IP, or permissions for action"}
+2025-09-29 14:02:17,076 ERROR: Failed to place order: API error: {'code': -2015, 'msg': 'Invalid API-key, IP, or permissions for action'}
+Traceback (most recent call last):
+  File "C:\Users\Admin\OneDrive\Desktop\Aditi\Projects\binance trading bot\main.py", line 213, in main
+    resp = bot.place_order(
+        symbol=args.symbol,
+    ...<7 lines>...
+        reduce_only=args.reduce_only
+    )
+  File "C:\Users\Admin\OneDrive\Desktop\Aditi\Projects\binance trading bot\main.py", line 171, in place_order
+    return self._send_signed_request("POST", ORDER_ENDPOINT, rest_payload)
+           ~~~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\Admin\OneDrive\Desktop\Aditi\Projects\binance trading bot\main.py", line 110, in _send_signed_request
+    raise Exception(f"API error: {err}")
+Exception: API error: {'code': -2015, 'msg': 'Invalid API-key, IP, or permissions for action'}
+2025-09-29 14:04:05,283 DEBUG: python-binance Client available
+2025-09-29 14:04:05,284 DEBUG: Pinging https://testnet.binancefuture.com/fapi/v1/ping
+2025-09-29 14:04:06,806 INFO: Connected to Binance Futures Testnet
+2025-09-29 14:04:06,807 DEBUG: Placing order via python-binance client.futures_create_order
+2025-09-29 14:04:08,517 DEBUG: python-binance client failed: APIError(code=-2015): Invalid API-key, IP, or permissions for action; falling back to REST
+2025-09-29 14:04:08,518 DEBUG: REQUEST -> POST https://testnet.binancefuture.com/fapi/v1/order symbol=BTCUSDT&side=BUY&type=MARKET&quantity=0.001&timestamp=1759134848518&signature=f5480a2d6fe663ab7aacbff5f8c60d43461ea78818303e9006b0b63b34f13ec0
+2025-09-29 14:04:09,371 DEBUG: RESPONSE 401: {"code":-2015,"msg":"Invalid API-key, IP, or permissions for action"}
+2025-09-29 14:04:09,372 ERROR: Failed to place order: API error: {'code': -2015, 'msg': 'Invalid API-key, IP, or permissions for action'}
+Traceback (most recent call last):
+  File "C:\Users\Admin\OneDrive\Desktop\Aditi\Projects\binance trading bot\main.py", line 213, in main
+    resp = bot.place_order(
+        symbol=args.symbol,
+    ...<7 lines>...
+        reduce_only=args.reduce_only
+    )
+  File "C:\Users\Admin\OneDrive\Desktop\Aditi\Projects\binance trading bot\main.py", line 171, in place_order
+    return self._send_signed_request("POST", ORDER_ENDPOINT, rest_payload)
+           ~~~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\Admin\OneDrive\Desktop\Aditi\Projects\binance trading bot\main.py", line 110, in _send_signed_request
+    raise Exception(f"API error: {err}")
+Exception: API error: {'code': -2015, 'msg': 'Invalid API-key, IP, or permissions for action'}
+2025-09-29 19:23:04,272 DEBUG: python-binance Client available
+2025-09-29 19:23:04,273 DEBUG: Pinging https://testnet.binancefuture.com/fapi/v1/ping
+2025-09-29 19:23:05,545 INFO: Connected to Binance Futures Testnet
+2025-09-29 19:23:05,546 DEBUG: Placing order via python-binance client.futures_create_order
+2025-09-29 19:23:06,630 DEBUG: python-binance client failed: APIError(code=-2015): Invalid API-key, IP, or permissions for action; falling back to REST
+2025-09-29 19:23:06,631 DEBUG: REQUEST -> POST https://testnet.binancefuture.com/fapi/v1/order symbol=BTCUSDT&side=BUY&type=MARKET&quantity=0.001&timestamp=1759153986631&signature=05774b6384446008898728f6e2b01cf18495d0fbd7264b9af8b05e32a11298db
+2025-09-29 19:23:07,682 DEBUG: RESPONSE 401: {"code":-2015,"msg":"Invalid API-key, IP, or permissions for action"}
+2025-09-29 19:23:07,682 ERROR: Failed to place order: API error: {'code': -2015, 'msg': 'Invalid API-key, IP, or permissions for action'}
+Traceback (most recent call last):
+  File "C:\Users\Admin\OneDrive\Desktop\Aditi\Projects\binance trading bot\main.py", line 213, in main
+    resp = bot.place_order(
+        symbol=args.symbol,
+    ...<7 lines>...
+        reduce_only=args.reduce_only
+    )
+  File "C:\Users\Admin\OneDrive\Desktop\Aditi\Projects\binance trading bot\main.py", line 171, in place_order
+    return self._send_signed_request("POST", ORDER_ENDPOINT, rest_payload)
+           ~~~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\Admin\OneDrive\Desktop\Aditi\Projects\binance trading bot\main.py", line 110, in _send_signed_request
+    raise Exception(f"API error: {err}")
+Exception: API error: {'code': -2015, 'msg': 'Invalid API-key, IP, or permissions for action'}
+2025-09-29 19:31:46,297 DEBUG: python-binance Client available
+2025-09-29 19:31:46,298 DEBUG: Pinging https://testnet.binancefuture.com/fapi/v1/ping
+2025-09-29 19:31:47,559 INFO: Connected to Binance Futures Testnet
+2025-09-29 19:31:47,560 DEBUG: Placing order via python-binance client.futures_create_order
+2025-09-29 19:31:48,638 DEBUG: python-binance client failed: APIError(code=-2015): Invalid API-key, IP, or permissions for action; falling back to REST
+2025-09-29 19:31:48,639 DEBUG: REQUEST -> POST https://testnet.binancefuture.com/fapi/v1/order symbol=BTCUSDT&side=BUY&type=MARKET&quantity=0.001&timestamp=1759154508639&signature=c7c64fe4c378a1c5965d7406f7e27ab8a1c7b210044af84d7c39fd0cfb3a8e30
+2025-09-29 19:31:49,781 DEBUG: RESPONSE 401: {"code":-2015,"msg":"Invalid API-key, IP, or permissions for action"}
+2025-09-29 19:31:49,782 ERROR: Failed to place order: API error: {'code': -2015, 'msg': 'Invalid API-key, IP, or permissions for action'}
+Traceback (most recent call last):
+  File "C:\Users\Admin\OneDrive\Desktop\Aditi\Projects\binance trading bot\main.py", line 213, in main
+    resp = bot.place_order(
+        symbol=args.symbol,
+    ...<7 lines>...
+        reduce_only=args.reduce_only
+    )
+  File "C:\Users\Admin\OneDrive\Desktop\Aditi\Projects\binance trading bot\main.py", line 171, in place_order
+    return self._send_signed_request("POST", ORDER_ENDPOINT, rest_payload)
+           ~~~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\Admin\OneDrive\Desktop\Aditi\Projects\binance trading bot\main.py", line 110, in _send_signed_request
+    raise Exception(f"API error: {err}")
+Exception: API error: {'code': -2015, 'msg': 'Invalid API-key, IP, or permissions for action'}
+2025-09-29 19:36:46,358 DEBUG: python-binance Client available
+2025-09-29 19:36:46,359 DEBUG: Pinging https://testnet.binancefuture.com/fapi/v1/ping
+2025-09-29 19:36:47,479 INFO: Connected to Binance Futures Testnet
+2025-09-29 19:36:47,480 DEBUG: Placing order via python-binance client.futures_create_order
+2025-09-29 19:36:48,668 DEBUG: python-binance client failed: APIError(code=-2015): Invalid API-key, IP, or permissions for action; falling back to REST
+2025-09-29 19:36:48,669 DEBUG: REQUEST -> POST https://testnet.binancefuture.com/fapi/v1/order symbol=BTCUSDT&side=BUY&type=MARKET&quantity=0.001&timestamp=1759154808669&signature=2b0f15197f16967c5f2be59c573be6a1ae7fca4089e76f9fe5521fc187d882cb
+2025-09-29 19:36:49,750 DEBUG: RESPONSE 401: {"code":-2015,"msg":"Invalid API-key, IP, or permissions for action"}
+2025-09-29 19:36:49,751 ERROR: Failed to place order: API error: {'code': -2015, 'msg': 'Invalid API-key, IP, or permissions for action'}
+Traceback (most recent call last):
+  File "C:\Users\Admin\OneDrive\Desktop\Aditi\Projects\binance trading bot\main.py", line 213, in main
+    resp = bot.place_order(
+        symbol=args.symbol,
+    ...<7 lines>...
+        reduce_only=args.reduce_only
+    )
+  File "C:\Users\Admin\OneDrive\Desktop\Aditi\Projects\binance trading bot\main.py", line 171, in place_order
+    return self._send_signed_request("POST", ORDER_ENDPOINT, rest_payload)
+           ~~~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\Admin\OneDrive\Desktop\Aditi\Projects\binance trading bot\main.py", line 110, in _send_signed_request
+    raise Exception(f"API error: {err}")
+Exception: API error: {'code': -2015, 'msg': 'Invalid API-key, IP, or permissions for action'}
+2025-09-29 19:40:03,651 DEBUG: python-binance Client available
+2025-09-29 19:40:03,652 DEBUG: Pinging https://testnet.binancefuture.com/fapi/v1/ping
+2025-09-29 19:40:04,791 INFO: Connected to Binance Futures Testnet
+2025-09-29 19:40:04,792 DEBUG: Placing order via python-binance client.futures_create_order
+2025-09-29 19:40:05,916 DEBUG: python-binance client failed: APIError(code=-2015): Invalid API-key, IP, or permissions for action; falling back to REST
+2025-09-29 19:40:05,917 DEBUG: REQUEST -> POST https://testnet.binancefuture.com/fapi/v1/order symbol=BTCUSDT&side=BUY&type=MARKET&quantity=0.001&timestamp=1759155005917&signature=1f35abce56cc7264acc20fac41f69dc581c355785a8dbf22f24770ee952879da
+2025-09-29 19:40:06,757 DEBUG: RESPONSE 401: {"code":-2015,"msg":"Invalid API-key, IP, or permissions for action"}
+2025-09-29 19:40:06,758 ERROR: Failed to place order: API error: {'code': -2015, 'msg': 'Invalid API-key, IP, or permissions for action'}
+Traceback (most recent call last):
+  File "C:\Users\Admin\OneDrive\Desktop\Aditi\Projects\binance trading bot\main.py", line 213, in main
+    resp = bot.place_order(
+        symbol=args.symbol,
+    ...<7 lines>...
+        reduce_only=args.reduce_only
+    )
+  File "C:\Users\Admin\OneDrive\Desktop\Aditi\Projects\binance trading bot\main.py", line 171, in place_order
+    return self._send_signed_request("POST", ORDER_ENDPOINT, rest_payload)
+           ~~~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\Admin\OneDrive\Desktop\Aditi\Projects\binance trading bot\main.py", line 110, in _send_signed_request
+    raise Exception(f"API error: {err}")
+Exception: API error: {'code': -2015, 'msg': 'Invalid API-key, IP, or permissions for action'}
+2025-09-29 19:43:00,726 DEBUG: python-binance Client available
+2025-09-29 19:43:00,727 DEBUG: Pinging https://testnet.binancefuture.com/fapi/v1/ping
+2025-09-29 19:43:01,869 INFO: Connected to Binance Futures Testnet
+2025-09-29 19:43:01,869 DEBUG: Placing order via python-binance client.futures_create_order
+2025-09-29 19:43:02,951 DEBUG: python-binance client failed: APIError(code=-2014): API-key format invalid.; falling back to REST
+2025-09-29 19:43:02,951 DEBUG: REQUEST -> POST https://testnet.binancefuture.com/fapi/v1/order symbol=BTCUSDT&side=BUY&type=MARKET&quantity=0.01&timestamp=1759155182951&signature=7a184a176b55ede760e71bde2bb8801597eca4d997d543d2b3bd0ef52226ac40
+2025-09-29 19:43:04,009 DEBUG: RESPONSE 401: {"code":-2014,"msg":"API-key format invalid."}
+2025-09-29 19:43:04,010 ERROR: Failed to place order: API error: {'code': -2014, 'msg': 'API-key format invalid.'}
+Traceback (most recent call last):
+  File "C:\Users\Admin\OneDrive\Desktop\Aditi\Projects\binance trading bot\main.py", line 213, in main
+    resp = bot.place_order(
+        symbol=args.symbol,
+    ...<7 lines>...
+        reduce_only=args.reduce_only
+    )
+  File "C:\Users\Admin\OneDrive\Desktop\Aditi\Projects\binance trading bot\main.py", line 171, in place_order
+    return self._send_signed_request("POST", ORDER_ENDPOINT, rest_payload)
+           ~~~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\Admin\OneDrive\Desktop\Aditi\Projects\binance trading bot\main.py", line 110, in _send_signed_request
+    raise Exception(f"API error: {err}")
+Exception: API error: {'code': -2014, 'msg': 'API-key format invalid.'}
+2025-09-29 19:44:24,105 DEBUG: python-binance Client available
+2025-09-29 19:44:24,106 DEBUG: Pinging https://testnet.binancefuture.com/fapi/v1/ping
+2025-09-29 19:44:25,262 INFO: Connected to Binance Futures Testnet
+2025-09-29 19:44:25,263 DEBUG: Placing order via python-binance client.futures_create_order
+2025-09-29 19:44:26,393 DEBUG: python-binance client failed: APIError(code=-2015): Invalid API-key, IP, or permissions for action; falling back to REST
+2025-09-29 19:44:26,394 DEBUG: REQUEST -> POST https://testnet.binancefuture.com/fapi/v1/order symbol=BTCUSDT&side=BUY&type=MARKET&quantity=0.01&timestamp=1759155266394&signature=bd6ba8021612310bc4940852e0c8583962aca3e68a56716f17ba148ea52298a1
+2025-09-29 19:44:27,469 DEBUG: RESPONSE 401: {"code":-2015,"msg":"Invalid API-key, IP, or permissions for action"}
+2025-09-29 19:44:27,470 ERROR: Failed to place order: API error: {'code': -2015, 'msg': 'Invalid API-key, IP, or permissions for action'}
+Traceback (most recent call last):
+  File "C:\Users\Admin\OneDrive\Desktop\Aditi\Projects\binance trading bot\main.py", line 213, in main
+    resp = bot.place_order(
+        symbol=args.symbol,
+    ...<7 lines>...
+        reduce_only=args.reduce_only
+    )
+  File "C:\Users\Admin\OneDrive\Desktop\Aditi\Projects\binance trading bot\main.py", line 171, in place_order
+    return self._send_signed_request("POST", ORDER_ENDPOINT, rest_payload)
+           ~~~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\Admin\OneDrive\Desktop\Aditi\Projects\binance trading bot\main.py", line 110, in _send_signed_request
+    raise Exception(f"API error: {err}")
+Exception: API error: {'code': -2015, 'msg': 'Invalid API-key, IP, or permissions for action'}
+2025-09-29 19:45:09,085 DEBUG: python-binance Client available
+2025-09-29 19:45:09,086 DEBUG: Pinging https://testnet.binancefuture.com/fapi/v1/ping
+2025-09-29 19:45:10,200 INFO: Connected to Binance Futures Testnet
+2025-09-29 19:45:10,201 DEBUG: Placing order via python-binance client.futures_create_order
+2025-09-29 19:45:11,293 DEBUG: python-binance client failed: APIError(code=-2015): Invalid API-key, IP, or permissions for action; falling back to REST
+2025-09-29 19:45:11,294 DEBUG: REQUEST -> POST https://testnet.binancefuture.com/fapi/v1/order symbol=BTCUSDT&side=BUY&type=MARKET&quantity=0.1&timestamp=1759155311294&signature=0d95afcc67ff43301fb0442e14446c1dc61997f5e4cf8872986ef3d1c8a2344c
+2025-09-29 19:45:12,378 DEBUG: RESPONSE 401: {"code":-2015,"msg":"Invalid API-key, IP, or permissions for action"}
+2025-09-29 19:45:12,378 ERROR: Failed to place order: API error: {'code': -2015, 'msg': 'Invalid API-key, IP, or permissions for action'}
+Traceback (most recent call last):
+  File "C:\Users\Admin\OneDrive\Desktop\Aditi\Projects\binance trading bot\main.py", line 213, in main
+    resp = bot.place_order(
+        symbol=args.symbol,
+    ...<7 lines>...
+        reduce_only=args.reduce_only
+    )
+  File "C:\Users\Admin\OneDrive\Desktop\Aditi\Projects\binance trading bot\main.py", line 171, in place_order
+    return self._send_signed_request("POST", ORDER_ENDPOINT, rest_payload)
+           ~~~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\Admin\OneDrive\Desktop\Aditi\Projects\binance trading bot\main.py", line 110, in _send_signed_request
+    raise Exception(f"API error: {err}")
+Exception: API error: {'code': -2015, 'msg': 'Invalid API-key, IP, or permissions for action'}
+2025-09-29 19:46:53,185 DEBUG: python-binance Client available
+2025-09-29 19:46:53,186 DEBUG: Pinging https://testnet.binancefuture.com/fapi/v1/ping
+2025-09-29 19:46:54,371 INFO: Connected to Binance Futures Testnet
+2025-09-29 19:46:54,372 DEBUG: Placing order via python-binance client.futures_create_order
+2025-09-29 19:46:55,465 DEBUG: python-binance client failed: APIError(code=-2015): Invalid API-key, IP, or permissions for action; falling back to REST
+2025-09-29 19:46:55,466 DEBUG: REQUEST -> POST https://testnet.binancefuture.com/fapi/v1/order symbol=BTCUSDT&side=BUY&type=MARKET&quantity=0.1&timestamp=1759155415466&signature=0f22e3897bf4df666ff4353042744aa447e9186acedbc3bda854bc76e2de03be
+2025-09-29 19:46:56,582 DEBUG: RESPONSE 401: {"code":-2015,"msg":"Invalid API-key, IP, or permissions for action"}
+2025-09-29 19:46:56,582 ERROR: Failed to place order: API error: {'code': -2015, 'msg': 'Invalid API-key, IP, or permissions for action'}
+Traceback (most recent call last):
+  File "C:\Users\Admin\OneDrive\Desktop\Aditi\Projects\binance trading bot\main.py", line 213, in main
+    resp = bot.place_order(
+        symbol=args.symbol,
+    ...<7 lines>...
+        reduce_only=args.reduce_only
+    )
+  File "C:\Users\Admin\OneDrive\Desktop\Aditi\Projects\binance trading bot\main.py", line 171, in place_order
+    return self._send_signed_request("POST", ORDER_ENDPOINT, rest_payload)
+           ~~~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\Admin\OneDrive\Desktop\Aditi\Projects\binance trading bot\main.py", line 110, in _send_signed_request
+    raise Exception(f"API error: {err}")
+Exception: API error: {'code': -2015, 'msg': 'Invalid API-key, IP, or permissions for action'}
+2025-09-29 19:48:20,535 DEBUG: python-binance Client available
+2025-09-29 19:48:20,536 DEBUG: Pinging https://testnet.binancefuture.com/fapi/v1/ping
+2025-09-29 19:48:21,637 INFO: Connected to Binance Futures Testnet
+2025-09-29 19:48:21,638 DEBUG: Placing order via python-binance client.futures_create_order
+2025-09-29 19:48:22,728 DEBUG: python-binance client failed: APIError(code=-2015): Invalid API-key, IP, or permissions for action; falling back to REST
+2025-09-29 19:48:22,729 DEBUG: REQUEST -> POST https://testnet.binancefuture.com/fapi/v1/order symbol=BTCUSDT&side=BUY&type=MARKET&quantity=0.1&timestamp=1759155502729&signature=03b6570290e87bf69b0ff75383f3037b40127c48ee50a16f842a75e19c5ab08c
+2025-09-29 19:48:23,780 DEBUG: RESPONSE 401: {"code":-2015,"msg":"Invalid API-key, IP, or permissions for action"}
+2025-09-29 19:48:23,781 ERROR: Failed to place order: API error: {'code': -2015, 'msg': 'Invalid API-key, IP, or permissions for action'}
+Traceback (most recent call last):
+  File "C:\Users\Admin\OneDrive\Desktop\Aditi\Projects\binance trading bot\main.py", line 213, in main
+    resp = bot.place_order(
+        symbol=args.symbol,
+    ...<7 lines>...
+        reduce_only=args.reduce_only
+    )
+  File "C:\Users\Admin\OneDrive\Desktop\Aditi\Projects\binance trading bot\main.py", line 171, in place_order
+    return self._send_signed_request("POST", ORDER_ENDPOINT, rest_payload)
+           ~~~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\Admin\OneDrive\Desktop\Aditi\Projects\binance trading bot\main.py", line 110, in _send_signed_request
+    raise Exception(f"API error: {err}")
+Exception: API error: {'code': -2015, 'msg': 'Invalid API-key, IP, or permissions for action'}
+2025-09-29 19:52:38,913 DEBUG: python-binance Client available
+2025-09-29 19:52:38,914 DEBUG: Pinging https://testnet.binancefuture.com/fapi/v1/ping
+2025-09-29 19:52:40,067 INFO: Connected to Binance Futures Testnet
+2025-09-29 19:52:40,068 DEBUG: Placing order via python-binance client.futures_create_order
+2025-09-29 19:52:41,140 DEBUG: python-binance client failed: APIError(code=-2015): Invalid API-key, IP, or permissions for action; falling back to REST
+2025-09-29 19:52:41,140 DEBUG: REQUEST -> POST https://testnet.binancefuture.com/fapi/v1/order symbol=BTCUSDT&side=BUY&type=MARKET&quantity=0.01&timestamp=1759155761140&signature=c4e05e7490d0ea54bc1cf54937885db67bc73c9d428c5865cb75c9059e1fa7e2
+2025-09-29 19:52:41,998 DEBUG: RESPONSE 401: {"code":-2015,"msg":"Invalid API-key, IP, or permissions for action"}
+2025-09-29 19:52:41,998 ERROR: Failed to place order: API error: {'code': -2015, 'msg': 'Invalid API-key, IP, or permissions for action'}
+Traceback (most recent call last):
+  File "C:\Users\Admin\OneDrive\Desktop\Aditi\Projects\binance trading bot\main.py", line 213, in main
+    resp = bot.place_order(
+        symbol=args.symbol,
+    ...<7 lines>...
+        reduce_only=args.reduce_only
+    )
+  File "C:\Users\Admin\OneDrive\Desktop\Aditi\Projects\binance trading bot\main.py", line 171, in place_order
+    return self._send_signed_request("POST", ORDER_ENDPOINT, rest_payload)
+           ~~~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\Admin\OneDrive\Desktop\Aditi\Projects\binance trading bot\main.py", line 110, in _send_signed_request
+    raise Exception(f"API error: {err}")
+Exception: API error: {'code': -2015, 'msg': 'Invalid API-key, IP, or permissions for action'}
+2025-09-29 19:56:59,599 DEBUG: python-binance Client available
+2025-09-29 19:56:59,600 DEBUG: Pinging https://testnet.binancefuture.com/fapi/v1/ping
+2025-09-29 19:57:00,751 INFO: Connected to Binance Futures Testnet
+2025-09-29 19:57:00,752 DEBUG: Placing order via python-binance client.futures_create_order
+2025-09-29 19:57:01,907 DEBUG: python-binance client failed: APIError(code=-2015): Invalid API-key, IP, or permissions for action; falling back to REST
+2025-09-29 19:57:01,907 DEBUG: REQUEST -> POST https://testnet.binancefuture.com/fapi/v1/order symbol=BTCUSDT&side=BUY&type=MARKET&quantity=0.01&timestamp=1759156021907&signature=426b7825b641514756cdf97b5c31062d21ade09659c4180eb66389008b4a3609
+2025-09-29 19:57:03,020 DEBUG: RESPONSE 401: {"code":-2015,"msg":"Invalid API-key, IP, or permissions for action"}
+2025-09-29 19:57:03,021 ERROR: Failed to place order: API error: {'code': -2015, 'msg': 'Invalid API-key, IP, or permissions for action'}
+Traceback (most recent call last):
+  File "C:\Users\Admin\OneDrive\Desktop\Aditi\Projects\binance trading bot\main.py", line 213, in main
+    resp = bot.place_order(
+        symbol=args.symbol,
+    ...<7 lines>...
+        reduce_only=args.reduce_only
+    )
+  File "C:\Users\Admin\OneDrive\Desktop\Aditi\Projects\binance trading bot\main.py", line 171, in place_order
+    return self._send_signed_request("POST", ORDER_ENDPOINT, rest_payload)
+           ~~~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\Admin\OneDrive\Desktop\Aditi\Projects\binance trading bot\main.py", line 110, in _send_signed_request
+    raise Exception(f"API error: {err}")
+Exception: API error: {'code': -2015, 'msg': 'Invalid API-key, IP, or permissions for action'}
+2025-09-29 20:09:07,906 DEBUG: python-binance Client available
+2025-09-29 20:09:07,907 DEBUG: Pinging https://testnet.binancefuture.com/fapi/v1/ping
+2025-09-29 20:09:09,050 INFO: Connected to Binance Futures Testnet
+2025-09-29 20:09:09,051 DEBUG: Placing order via python-binance client.futures_create_order
+2025-09-29 20:09:10,219 DEBUG: python-binance client failed: APIError(code=-2015): Invalid API-key, IP, or permissions for action; falling back to REST
+2025-09-29 20:09:10,220 DEBUG: REQUEST -> POST https://testnet.binancefuture.com/fapi/v1/order symbol=BTCUSDT&side=BUY&type=MARKET&quantity=0.01&timestamp=1759156750220&signature=710e14f8ac7732e25d5d7355675646aeecd2f21676a8aa2616c13d4cac1c2c09
+2025-09-29 20:09:11,300 DEBUG: RESPONSE 401: {"code":-2015,"msg":"Invalid API-key, IP, or permissions for action"}
+2025-09-29 20:09:11,300 ERROR: Failed to place order: API error: {'code': -2015, 'msg': 'Invalid API-key, IP, or permissions for action'}
+Traceback (most recent call last):
+  File "C:\Users\Admin\OneDrive\Desktop\Aditi\Projects\binance trading bot\main.py", line 213, in main
+    resp = bot.place_order(
+        symbol=args.symbol,
+    ...<7 lines>...
+        reduce_only=args.reduce_only
+    )
+  File "C:\Users\Admin\OneDrive\Desktop\Aditi\Projects\binance trading bot\main.py", line 171, in place_order
+    return self._send_signed_request("POST", ORDER_ENDPOINT, rest_payload)
+           ~~~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\Admin\OneDrive\Desktop\Aditi\Projects\binance trading bot\main.py", line 110, in _send_signed_request
+    raise Exception(f"API error: {err}")
+Exception: API error: {'code': -2015, 'msg': 'Invalid API-key, IP, or permissions for action'}
+2025-09-29 20:25:35,085 DEBUG: python-binance Client available
+2025-09-29 20:25:35,086 DEBUG: Pinging https://testnet.binancefuture.com/fapi/v1/ping
+2025-09-29 20:25:36,262 INFO: Connected to Binance Futures Testnet
+2025-09-29 20:25:36,263 DEBUG: Placing order via python-binance client.futures_create_order
+2025-09-29 20:25:37,393 DEBUG: python-binance client failed: APIError(code=-2015): Invalid API-key, IP, or permissions for action; falling back to REST
+2025-09-29 20:25:37,393 DEBUG: REQUEST -> POST https://testnet.binancefuture.com/fapi/v1/order symbol=BTCUSDT&side=BUY&type=MARKET&quantity=0.01&timestamp=1759157737393&signature=5466d4aaf185f38d817365805bf4a55ff3f02931f947f02ba362caaa226de528
+2025-09-29 20:25:38,478 DEBUG: RESPONSE 401: {"code":-2015,"msg":"Invalid API-key, IP, or permissions for action"}
+2025-09-29 20:25:38,478 ERROR: Failed to place order: API error: {'code': -2015, 'msg': 'Invalid API-key, IP, or permissions for action'}
+Traceback (most recent call last):
+  File "C:\Users\Admin\OneDrive\Desktop\Aditi\Projects\binance trading bot\main.py", line 213, in main
+    resp = bot.place_order(
+        symbol=args.symbol,
+    ...<7 lines>...
+        reduce_only=args.reduce_only
+    )
+  File "C:\Users\Admin\OneDrive\Desktop\Aditi\Projects\binance trading bot\main.py", line 171, in place_order
+    return self._send_signed_request("POST", ORDER_ENDPOINT, rest_payload)
+           ~~~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\Admin\OneDrive\Desktop\Aditi\Projects\binance trading bot\main.py", line 110, in _send_signed_request
+    raise Exception(f"API error: {err}")
+Exception: API error: {'code': -2015, 'msg': 'Invalid API-key, IP, or permissions for action'}
